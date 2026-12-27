@@ -73,7 +73,7 @@
           <artifactId>maven-release-plugin</artifactId>
           <!-- Try releasing with release plugin 2.5 so that we can actually release with git 1.9 
                (seems there are a log of bugs, especially http://jira.codehaus.org/browse/MRELEASE-812 ) -->
-          <version>2.5</version>
+          <version>2.5.3</version>
         </plugin>
       </plugins> 
     </pluginManagement>  
